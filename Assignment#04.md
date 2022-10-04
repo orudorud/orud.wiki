@@ -1,5 +1,6 @@
 
-<img width="1440" alt="스크린샷 2022-10-04 오후 10 00 57" src="https://user-images.githubusercontent.com/112946599/193828786-45d378bc-b7ed-4fd9-9a5e-1e5525cac1a3.png">
+<img width="1440" alt="스크린샷 2022-10-04 오후 10 19 34" src="https://user-images.githubusercontent.com/112946599/193829851-3ec96ed5-8a3e-4ebc-8beb-c529d3fadca3.png">
+img width="1440" alt="스크린샷 2022-10-04 오후 10 00 57" src="https://user-images.githubusercontent.com/112946599/193828786-45d378bc-b7ed-4fd9-9a5e-1e5525cac1a3.png">
 <img width="1440" alt="스크린샷 2022-10-04 오후 10 01 52" src="https://user-images.githubusercontent.com/112946599/193828706-27947ad6-1c43-4ae5-906e-1b60950a58f8.png">
 <img width="1440" alt="스크린샷 2022-10-04 오후 10 02 28" src="https://user-images.githubusercontent.com/112946599/193828907-5415b267-e5d1-42f9-bf09-8f4cf0b4e9ef.png">
 <img width="1440" alt="스크린샷 2022-10-04 오후 10 02 35" src="https://user-images.githubusercontent.com/112946599/193828919-65d9dde8-4162-4c3e-8123-e563aea776dc.png">
