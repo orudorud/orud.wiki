@@ -1,6 +1,5 @@
 
 <img width="1440" alt="스크린샷 2022-10-04 오후 10 00 57" src="https://user-images.githubusercontent.com/112946599/193828786-45d378bc-b7ed-4fd9-9a5e-1e5525cac1a3.png">
-
 <img width="1440" alt="스크린샷 2022-10-04 오후 10 01 52" src="https://user-images.githubusercontent.com/112946599/193828706-27947ad6-1c43-4ae5-906e-1b60950a58f8.png">
 <img width="1440" alt="스크린샷 2022-10-04 오후 10 02 28" src="https://user-images.githubusercontent.com/112946599/193828907-5415b267-e5d1-42f9-bf09-8f4cf0b4e9ef.png">
 <img width="1440" alt="스크린샷 2022-10-04 오후 10 02 35" src="https://user-images.githubusercontent.com/112946599/193828919-65d9dde8-4162-4c3e-8123-e563aea776dc.png">
@@ -14,8 +13,8 @@
 src="https://user-images.githubusercontent.com/112946599/193829035-0e392844-8eb2-40cd-b88a-a22931ecdbe4.png">
 <img width="1440" alt="스크린샷 2022-10-04 오후 10 08 56" src="https://user-images.githubusercontent.com/112946599/193829084-5e312752-cf1a-4fdf-b9e0-45c7daed01b2.png">
 <img width="1440" alt="스크린샷 2022-10-04 오후 10 10 03" src="https://user-images.githubusercontent.com/112946599/193829093-0a5206e6-1b67-44cd-bba8-93f3c4661f25.png">
-
-![Uploading 스크린샷 2022-10-04 오후 10.10.51.png…]()
+<img width="1440" alt="스크린샷 2022-10-04 오후 10 00 57" src="https://user-images.githubusercontent.com/112946599/193829361-35128dcb-e7eb-4f80-8b33-46ae37e39304.png">
+<img width="1440" alt="스크린샷 2022-10-04 오후 10 10 51" src="https://user-images.githubusercontent.com/112946599/193829412-21ad49f5-cd82-4214-95ff-14b0527427a3.png">
 
 
 
